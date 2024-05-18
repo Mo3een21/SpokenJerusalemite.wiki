@@ -14,6 +14,6 @@
 4- **Setup Meeting Between 2 Students:** Administrators should be able to schedule and arrange meetings between two students, possibly through a calendar or scheduling feature.
 
 # Non-Functional:
-### -
-### -
+### -Scalability: website should be able to grow up to 10,000 concurrent users.
+### -Reliability: the website should 
 ### -
