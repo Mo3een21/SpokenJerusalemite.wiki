@@ -1,4 +1,4 @@
-# Functional
+# _Functional_
 ## _Student Actor:_
 
 1- **Enroll in Course:** The system should allow students to enroll in courses by selecting a course and filling out a registration form.<br>
@@ -13,7 +13,7 @@
 3- **Add/Remove Volunteers:** Administrators should be able to manage volunteers by adding or removing them from the system.<br>
 4- **Setup Meeting Between 2 Students:** Administrators should be able to schedule and arrange meetings between two students, possibly through a calendar or scheduling feature.
 
-# Non-Functional:
-### -Scalability: website should be able to grow up to 10,000 concurrent users.
-### -Reliability: the website should 
-### -
+# _Non-Functional:_
+1- **Scalability: **the website is expected to grow up to 10000 users.<br>
+1- **Reliability:** the website is expected not to crash with a maximum of 3 thousand concurrent users.<br>
+1- **Security:** the website will not collect user data (information or cookies). And will ensure secure payments and donations to secure sensitive payment data.
