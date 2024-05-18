@@ -14,6 +14,6 @@
 4- **Setup Meeting Between 2 Students:** Administrators should be able to schedule and arrange meetings between two students, possibly through a calendar or scheduling feature.
 
 # _Non-Functional:_
-1- **Scalability: **the website is expected to grow up to 10000 users.<br>
-1- **Reliability:** the website is expected not to crash with a maximum of 3 thousand concurrent users.<br>
-1- **Security:** the website will not collect user data (information or cookies). And will ensure secure payments and donations to secure sensitive payment data.
+1- **Scalability:** the website is expected to grow up to 10000 users.<br>
+2- **Reliability:** the website is expected not to crash with a maximum of 3 thousand concurrent users.<br>
+3- **Security:** the website will not collect user data (information or cookies). And will ensure secure payments and donations to secure sensitive payment data.
