@@ -98,6 +98,8 @@
 | **Basic Flow** | 1. Admin logs in to the website.<br>2. Admin navigates to the volunteer management section.<br>3. Admin selects the option to add or remove a volunteer.<br>4. Admin enters the necessary details to add or remove the volunteer.<br>5. Admin confirms the action.<br>6. System updates the list of volunteers. |
 | **Exception Flow** | |
 
+
+### Setup Meeting Between Students 
 | Use Case Name                 | Setup Meeting Between Students                      |
 |------------------------------|-----------------------------------------------------|
 | Actors                       | Admin                                               |
