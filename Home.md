@@ -8,5 +8,5 @@ The community has been in constant growth since 2017, and is managed equally by 
 Beyond the internal activities of the community, we offer language courses, workshops and translation services for women and organizations from all over the country.
 
 
-# What is expected of us to do?
+# What is the goal of our project?
 Our aim is to build a comprehensive website that facilitates course management, user engagement, donation processing, and volunteer coordination. The platform is designed to serve as a central hub where administrators can manage courses and volunteers, users can browse and enroll in courses, and donors can contribute to our cause seamlessly
