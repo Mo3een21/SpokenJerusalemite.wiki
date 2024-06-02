@@ -1,2 +1,3 @@
 # Architecture Layer
-<img width="472" alt="layers" src="https://github.com/Mo3een21/SpokenJerusalemite/assets/160006681/85e61177-1ea0-41f4-b46f-a7d079ab5260">
+
+![Architecture Layers](https://github.com/Mo3een21/SpokenJerusalemite/assets/160006681/b2ac9fcd-07c1-4ce4-9dcc-d2b1042f5563)
